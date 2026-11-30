@@ -44,6 +44,252 @@
   <div class="cta-row">
     <a class="btn btn-primary" href="https://store.steampowered.com/app/4870980/AltusPixel/?utm_source=site&amp;utm_medium=web&amp;utm_campaign=whats-new" target="_blank" rel="noopener">Get It on Steam</a>
   </div>
+  <section class="wn-version" id="v2-362-0">
+    <h2>Version 2.362.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Doors Between Levels Teaches Entry</h3>
+      <p>Choose Help, then Learning Worlds, and press Start on Doors Between Levels to place an Entry in a vault, end a link at it, and arrive on it.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-361-0">
+    <h2>Version 2.361.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Exports Carry Height</h3>
+      <p>Export a level to Godot, Tiled, GameMaker, LDtk, or World JSON to get its Height layer and the height of each layer in front. Read the export notes for what each engine does with it.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Godot Gets a Script That Walks by Height</h3>
+      <p>Attach height_walker.gd from a Godot export to a character to stop it at cliffs, climb stairs, and cross bridges as Play the Level does. The scene holds a wall body for each height.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Tiled, LDtk, and GameMaker Bring Height Back</h3>
+      <p>Import a Tiled map, an LDtk project, or a GameMaker room that holds a Height layer to get its heights, stairs, bridges, and layer heights again.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>World JSON Lists Walls by Height</h3>
+      <p>Read the walls a character meets at each height under by_height in a World JSON file, and the walls of a character on stairs under on_stairs.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>GameMaker Tile Sets Saved by the IDE Import Right</h3>
+      <p>Import a GameMaker room or tile set that the GameMaker IDE has saved to get each tile with its own picture. A tile sheet is now cut by its sprite.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-360-0">
+    <h2>Version 2.360.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Height Layer Raises Hills and Cliffs</h3>
+      <p>Choose Layer, then Add Height Layer, set Height in Tool Options, and paint a hilltop with the Stamp. Each height wears its own shade and number.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Stairs Join Heights and Bridges Cross Over Them</h3>
+      <p>Set Kind to Stairs or Bridge in Tool Options on the Height layer. A player climbs stairs to a hill, crosses a bridge from its own height, and walks under it from lower ground.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Set Layer Height Hides Only the Characters Below</h3>
+      <p>Right-click a layer in front of characters and choose Set Layer Height. A player below that height is drawn under the layer, and a player at that height is drawn over it.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Play the Level and Reach Check Walk by Height</h3>
+      <p>Press F5 to walk a level by its heights, and read under the picture why a step is refused. Reach Check follows stairs and bridges, and names a thing on a deck that no walk can reach.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Climb a Hill Is a New Learning World</h3>
+      <p>Choose Help, then Learning Worlds, and press Start on Climb a Hill to paint hills, stairs, and a bridge, then walk over it and under it.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-359-0">
+    <h2>Version 2.359.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Entry Marks Where a Player Arrives</h3>
+      <p>Pick the Object Tool, choose Entry in Tool Options, and click a level to place the spot where a player arrives. A kind of your own named Entry is now named Entry 2.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Links End at an Entry</h3>
+      <p>Drag a link on the World Board and pick an Entry of the far level under Entry Name. The player lands on the Entry itself, and the link is walked from its start only.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Ship Check Names an Entry No Link Ends At</h3>
+      <p>Run Ship Check to find each Entry that no link ends at. Godot and Tiled write a link with the name of its Entry, and World JSON lists the Entry things of each level under entries.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Layers List Shows the Start of Every Name</h3>
+      <p>Read a long layer name in the Layers list with its middle cut, so its first letters and its badges both show. Hover the row to read the whole name.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Props Layers Say Why They Do Not Sort</h3>
+      <p>Hover a props layer that has Lower Props in Front on and does not sort with characters to read which layer to move it above.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-358-0">
+    <h2>Version 2.358.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Exports Carry the Line, Walk Behind, and Ground Line</h3>
+      <p>Export a level to Godot, Tiled, GameMaker, LDtk, or World JSON to get its layers in front written over the objects, its Walk Behind tiles on a layer of their own, and each Ground Line on its prop. Read the export notes for what an engine cannot hold.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Godot Sorts Characters with Tall Props</h3>
+      <p>Place a character under the node of an object in a Godot export to see it pass behind a prop that stands south of it. The props of a layer with Lower Props in Front on sort with the objects there.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Older Levels Export Their Objects at the Line</h3>
+      <p>Export an older level again to get its objects where characters walk. Godot draws them over every layer behind, and LDtk lists its Entities layers above the tile layers.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Tiled, LDtk, and GameMaker Bring the Line Back</h3>
+      <p>Import a Tiled map, an LDtk project, or a GameMaker room to get each layer in front of its objects as a layer in front of characters. Tiled and LDtk bring back Walk Behind tiles and Ground Lines too.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>World JSON Says Sort by Y on a Tile Layer</h3>
+      <p>Read Sort by Y on a tile layer of a World JSON file, beside the new keys for layers in front, Walk Behind tiles, and Ground Lines. The page docs/world_json.md names each key.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-357-0">
+    <h2>Version 2.357.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Layers Go in Front of Characters</h3>
+      <p>Right-click a layer of a level and choose Put in Front of Characters to draw it over the player and every thing. The Layers list shows the line Characters Walk Here between the layers in front and the layers behind.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Walk Behind Tiles Hide Characters</h3>
+      <p>Right-click a tile in the Tiles list and choose Walk Behind to hide the player and every thing where that tile is drawn. A marked tile wears a small mark at its bottom left in the Tile Grid.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Ground Line Sets Where a Prop Meets the Ground</h3>
+      <p>Right-click a prop in the Prop Library, choose Ground Line, and drag the line to the foot of the trunk. Characters then walk in front of the trunk and behind the top.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Characters Walk Behind Tall Props in Every Level</h3>
+      <p>Play a level whose props layer has Lower Props in Front on to see the player pass behind a prop that stands south of it. Levels made before this version play this way too, and a wall tint no longer covers such a prop.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Walk Behind a Tree Is a New Learning World</h3>
+      <p>Choose Help, then Learning Worlds, and press Start on Walk Behind a Tree. Its steps mark a treetop, set the Ground Line of a tall tree, and put a roof in front of characters.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-356-0">
+    <h2>Version 2.356.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Learning Worlds Teach One Thing Each</h3>
+      <p>Choose Help, then Learning Worlds, and press Start on a small world. Each step lights the thing to use and waits until you have done it, and a finished world gets a check mark.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Worlds for Tiles, Walls, Things, Doors, Props, and Export</h3>
+      <p>Paint a map with tiles, make a crate solid and a plank a ledge, place a coin, a key, and a locked door, join levels with a doorway, capture a prop, and send a level to Tiled.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Play the Level Says What to Try in a Learning World</h3>
+      <p>Read the line at the top of the Play window to see where to walk next. Press Esc there to stop the play and carry on with the steps.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-355-0">
+    <h2>Version 2.355.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Pixel Doctor Fix Button Shows What a Click Changes</h3>
+      <p>Open Image, then Pixel Doctor, pick a kind of finding, and read the line beside the Fix button, such as 3 Lone Pixels, before you click. The button itself now reads Fix every time.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-354-0">
+    <h2>Version 2.354.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Props Come Back in from Tiled, LDtk, and GameMaker</h3>
+      <p>Import a Tiled map, an LDtk project, or a GameMaker room and find each placed prop in the Prop Library and on its layer, with its flips and its turn. Earlier builds left those props out.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Open a GameMaker Room</h3>
+      <p>Choose File, then Import, then GameMaker Room to open a room as a level, with its tile layers and its placed sprites as props. Read the notes after the import to see what was left out.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>LDtk Opens an Exported Project Clean</h3>
+      <p>Export to LDtk and open the project in LDtk 1.5.3 with no unsaved mark in its title. Earlier builds wrote a file that LDtk changed as it opened.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Godot Scenes Hold the Opacity of a Tile Layer</h3>
+      <p>Export a level with a faded tile layer to Godot and see the same fade in the scene. Earlier builds wrote those layers at full strength.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Smoother Hover After a Prop Edit</h3>
+      <p>Move a prop on a picture with folders or effect layers, then move the mouse right away with no stutter.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-353-0">
+    <h2>Version 2.353.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Shorter Button Names in the Prop Library</h3>
+      <p>Press Capture, Split, Import, Folder, or Reveal under the Prop Library, and Mine beside Project above it. Hover over a button to read what it does. Find Capture, Recolor, Variant, Send, Reveal, and GameMaker in the Tile Library window.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Welcome Line Reads Whole at Every Text Size</h3>
+      <p>Choose View, then Text Size, then Largest, and read both rows of the welcome line. Start the lesson from the Help menu to send the welcome line away.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Placed Things Columns Fit the Text Size</h3>
+      <p>Open Placed Things at any text size and read every heading, name, and place in full, with no sideways scroll bar.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Edit a Hidden Thing in the Object Panel</h3>
+      <p>Choose a hidden thing in Placed Things and change it in the Object panel, turns included. Tools on the map still leave a hidden thing alone.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Scroll a Narrow Panel Rail Sideways</h3>
+      <p>Drag the panel rail narrower than its panels and use the scroll bar along its bottom to reach the rest.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-352-0">
+    <h2>Version 2.352.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Hide a Single Placed Thing</h3>
+      <p>Right-click a row in Placed Things and choose Hide to take that thing off the map and out of the game, then choose Show to bring it back. Click Show under the list to bring every hidden thing back at once. Open Ship Check to see every hidden thing named.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Replace Every Use in Every Level</h3>
+      <p>Right-click a prop in the Prop Library and choose Replace Every Use in Every Level to swap it across the whole project. Choose Undo Board Step to put every swapped prop back at once.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Props Reach Tiled, Godot, GameMaker, LDtk, and World JSON</h3>
+      <p>Export a level with props and find each placed prop in the engine as an object of its own, with its picture, its flips, and its turn. Earlier builds left props out of these exports.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>GameMaker and LDtk Stack Layers the Right Way Up</h3>
+      <p>Export a level with several tile layers to GameMaker or LDtk and see the top layer in front, as it is on the canvas. Earlier builds wrote those layers in the opposite order.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-351-0">
+    <h2>Version 2.351.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Panel Rail Holds Its Width</h3>
+      <p>Drag the panel rail to the width you like and switch between Studio, Animate, and World with the rail still that wide.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Saved Layouts Hold the Floating Panels</h3>
+      <p>Save a layout with the Prop Library, Placed Things, or Tile Grid where you want it, then choose that layout to put each panel back in its place, folded or open as it was.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Search Shows the Prop Library</h3>
+      <p>Choose Prop Library in Search to switch it on and see its panel at once.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Faster Edits on Large Levels</h3>
+      <p>Place a tile or move a prop on a large level with the Live Preview open and work with no pause after each edit. Press Capture on a large level and get the prop at once.</p>
+    </article>
+    <article class="wn-row" data-census="generated">
+      <h3>Undo Fits the Prop Library at Every Text Size</h3>
+      <p>Read the whole word on the Undo button of the Prop Library at every text size, with room left to type in the search box. Hover the button for its full name.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-350-0">
+    <h2>Version 2.350.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Guided First Sprite</h3>
+      <p>Choose Help, Guided First Sprite to draw a slime and make it hop, with the window lighting the thing to use at each step. Press Start the Lesson on the welcome line to begin it there.</p>
+    </article>
+  </section>
+  <section class="wn-version" id="v2-349-0">
+    <h2>Version 2.349.0</h2>
+    <article class="wn-row" data-census="generated">
+      <h3>Bigger Words for Menus and Panels</h3>
+      <p>Choose View, Text Size to make the words of the menus, panels, and dialogs larger, and the side panels widen to fit them. Your art stays exactly as it is.</p>
+    </article>
+  </section>
   <section class="wn-version" id="v2-348-0">
     <h2>Version 2.348.0</h2>
     <article class="wn-row" data-census="generated">
